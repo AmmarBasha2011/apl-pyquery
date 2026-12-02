@@ -1,0 +1,18 @@
+{
+  "name": "pyquery",
+  "version": "1.0.0",
+  "title": "مكتبة pyquery للغة APL",
+  "description": "استعلامات HTML بأسلوب jQuery. كلمات عربية للغة APL تلف حزمة pyquery.",
+  "entry": "pyquery_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyquery"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyquery"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyquery"
+}
