@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyquery للغة APL
 
 استعلامات HTML بأسلوب jQuery. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyquery`.
